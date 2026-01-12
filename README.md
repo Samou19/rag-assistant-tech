@@ -22,24 +22,19 @@ Un **assistant RAG (Retrieval-Augmented Generation)** entièrement **local**, co
 ## 🏗️ Architecture du projet
 
 rag-assistant-tech/
-│
+
 ├── ingestion/
-│ ├── loader.py # Chargement des documents
-│ ├── chunking.py # Découpage en chunks
-│ └── embeddings.py # Embeddings via Ollama
-│
+
 ├── retrieval/
-│ └── vector_store.py # FAISS / recherche vectorielle
-│
+
 ├── generation/
-│ ├── prompt.py # Construction du prompt RAG
-│ └── llm.py # LLM local (Ollama)
-│
+
 ├── data/
-│ └── docs/ # Documents métier (.md)
-│
+
 ├── app.py # Orchestration end-to-end
+
 ├── requirements.txt
+
 └── README.md
 
 
@@ -79,7 +74,7 @@ genai-env\Scripts\activate   # Windows
 ```bash
 pip install -r requirements.txt
 ```
-### 3️⃣ Installer les modèles Ollama
+### 3️⃣ Installer les modèles **Ollama**
 
 ```bash
 ollama pull mistral
@@ -121,8 +116,6 @@ Question (ou 'exit') : Comment fonctionne le pipeline de feature engineering ?
 
 ### 🔜 Améliorations possibles
 
- - Affichage des sources utilisées dans la réponse
-
  - API FastAPI (/chat)
 
  - Cache des embeddings
@@ -134,15 +127,13 @@ Question (ou 'exit') : Comment fonctionne le pipeline de feature engineering ?
 
 ### 💬 Ce que ce projet démontre
 
-- Compréhension profonde du RAG
+- Compréhension profonde du **RAG**
 
 - Maîtrise des contraintes infra réelles
 
 - Architecture GenAI propre et modulaire
 
 - Capacité à travailler sans dépendance cloud
-
-- Niveau Data Scientist / ML Engineer senior
 
 
 ### 🧑‍💻 Auteur
